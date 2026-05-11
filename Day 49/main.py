@@ -53,7 +53,7 @@ def register_account(name, email, password):
     register.click()
 
 
-def login(email="liuyushen123@gmail.com", password="YOUR_PASSWORD"):
+def login(email="shenliuyu@gigaTest.com", password="YOUR_PASSWORD"):
     login_btn = wait.until(ec.element_to_be_clickable((By.ID, "login-button")))
     login_btn.click()
 
