@@ -1,0 +1,292 @@
+organization_country,organization_city,organization_name,prize
+United States of America,"Cambridge, MA",Harvard University,29
+United States of America,"Stanford, CA",Stanford University,23
+United States of America,"Cambridge, MA",Massachusetts Institute of Technology (MIT),21
+United States of America,"Chicago, IL",University of Chicago,20
+United States of America,"Berkeley, CA",University of California,19
+United Kingdom,Cambridge,University of Cambridge,18
+United States of America,"New York, NY",Columbia University,17
+United States of America,"Pasadena, CA",California Institute of Technology (Caltech),17
+United States of America,"Princeton, NJ",Princeton University,15
+United States of America,"New York, NY",Rockefeller University,13
+United Kingdom,Oxford,University of Oxford,12
+United Kingdom,Cambridge,MRC Laboratory of Molecular Biology,10
+United States of America,"New Haven, CT",Yale University,9
+United States of America,"Ithaca, NY",Cornell University,8
+France,Paris,Sorbonne University,7
+United Kingdom,London,London University,7
+United States of America,"Boston, MA",Harvard Medical School,7
+United States of America,"Baltimore, MD",Johns Hopkins University,6
+Germany,Berlin,Berlin University,6
+United Kingdom,London,University College London,6
+United States of America,"Los Angeles, CA",University of California,6
+France,Paris,Institut Pasteur,6
+Germany,Heidelberg,University of Heidelberg,6
+Sweden,Uppsala,Uppsala University,5
+Germany,Göttingen,Goettingen University,5
+Sweden,Stockholm,Karolinska Institutet,5
+United States of America,"Dallas, TX",University of Texas Southwestern Medical Center at Dallas,5
+Germany,Munich,Munich University,5
+United States of America,"Santa Barbara, CA",University of California,5
+United States of America,"Bethesda, MD",National Institutes of Health,5
+Switzerland,Zurich,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology),4
+United States of America,"Philadelphia, PA",University of Pennsylvania,4
+Switzerland,Rüschlikon,IBM Zurich Research Laboratory,4
+United States of America,"St. Louis, MO",Washington University,4
+Russia,Moscow,P.N. Lebedev Physical Institute,4
+United States of America,"San Francisco, CA",University of California,4
+United States of America,"Urbana, IL",University of Illinois,4
+Japan,Kyoto,Kyoto University,4
+United States of America,"Murray Hill, NJ",Bell Laboratories,4
+United States of America,"Boulder, CO",University of Colorado,4
+United States of America,"Seattle, WA",University of Washington,4
+United States of America,"New York, NY",Rockefeller Institute for Medical Research,4
+United States of America,"New York, NY",New York University,4
+Switzerland,Zurich,University of Zurich,4
+Switzerland,Geneva,CERN,3
+United States of America,"San Diego, CA",University of California,3
+United Kingdom,Manchester,Victoria University,3
+Germany,Berlin-Dahlem,Max-Planck Institut,3
+United Kingdom,London,Imperial Cancer Research Fund,3
+Germany,Göttingen,Max-Planck-Institut,3
+Sweden,Stockholm,Stockholm University,3
+Germany,Kiel,Kiel University,3
+United States of America,"Irvine, CA",University of California,3
+Canada,Toronto,University of Toronto,3
+Russia,Moscow,Academy of Sciences,3
+United States of America,"Evanston, IL",Northwestern University,3
+United States of America,"Holmdel, NJ",Bell Laboratories,3
+Norway,Oslo,University of Oslo,3
+United States of America,"Seattle, WA",Fred Hutchinson Cancer Research Center,3
+United States of America,"Pittsburgh, PA",Carnegie Mellon University,3
+United States of America,"Madison, WI",University of Wisconsin,3
+Israel,Haifa,Technion - Israel Institute of Technology,3
+Denmark,Copenhagen,Copenhagen University,3
+United Kingdom,London,Imperial College,3
+France,Paris,Collège de France,3
+Netherlands,Leiden,Leiden University,3
+Netherlands,Amsterdam,Amsterdam University,2
+Germany,Leipzig,Leipzig University,2
+Norway,Trondheim,Norwegian University of Science and Technology (NTNU),2
+United States of America,"Houston, TX",Rice University,2
+Japan,Nagoya,Nagoya University,2
+United States of America,"Los Angeles, CA",University of Southern California,2
+Russia,Moscow,University of Moscow,2
+Germany,Munich,Technical University,2
+Netherlands,Utrecht,Utrecht University,2
+United States of America,"Chapel Hill, NC",University of North Carolina,2
+United Kingdom,Manchester,University of Manchester,2
+United Kingdom,London,Royal Institution of Great Britain,2
+United States of America,"Princeton, NJ",Rockefeller Institute for Medical Research,2
+United Kingdom,Edinburgh,Edinburgh University,2
+United States of America,"West Lafayette, IN",Purdue University,2
+Austria,Graz,Graz University,2
+Austria,Vienna,Vienna University,2
+Belgium,Brussels,Université Libre de Bruxelles,2
+United States of America,"Schenectady, NY",General Electric Company,2
+United Kingdom,Brighton,University of Sussex,2
+United States of America,"Rochester, MN",Mayo Clinic,2
+United Kingdom,London,National Institute for Medical Research,2
+United States of America,"Research Triangle Park, NC",Wellcome Research Laboratories,2
+France,Paris,Institut du Radium,2
+United States of America,"Providence, RI",Brown University,2
+United States of America,"Bloomington, IN",Indiana University,2
+United States of America,"Princeton, NJ",Institute for Advanced Study,2
+Germany,Breisgau,University of Freiburg,2
+France,Strasbourg,University of Strasbourg,2
+Germany,Berlin,Fritz-Haber-Institut der Max-Planck-Gesellschaft,2
+Switzerland,Geneva,University of Geneva,2
+Switzerland,Basel,Basel Institute for Immunology,2
+United States of America,"Nashville, TN",Vanderbilt University,2
+United Kingdom,Liverpool,Liverpool University,1
+United States of America,"Ashburn, VA","Janelia Research Campus, Howard Hughes Medical Institute",1
+United Kingdom,Liverpool,University College London,1
+United States of America,"Beverly, MA",New England Biolabs,1
+United Kingdom,London,"Central Research Laboratories, EMI",1
+United States of America,Austin TX,University of Texas,1
+United Kingdom,Nottingham,"University of Nottingham, School of Physics and Astronomy",1
+United Kingdom,London,Department of Scientific and Industrial Research,1
+United States of America,"Berkeley, CA",Lawrence Berkeley National Laboratory,1
+United Kingdom,London,London School of Economics and Political Science,1
+United States of America,"Boston, MA",Brigham and Women's Hospital,1
+United Kingdom,London,Marconi Wireless Telegraph Co. Ltd.,1
+United States of America,"Bar Harbor, ME",Jackson Laboratory,1
+United States of America,"Berkeley, CA",The Molecular Sciences Institute,1
+United Kingdom,Sheffield,Sheffield University,1
+United States of America,"Batavia, IL",Fermi National Accelerator Laboratory,1
+United States of America,"Argonne, IL",Argonne National Laboratory,1
+Argentina,Buenos Aires,Institute for Biochemical Research,1
+United States of America,"Boston, MA",Children's Medical Center,1
+United States of America,"Salt Lake City, UT",University of Utah,1
+United States of America,"New York, NY",Binghamton University State University of New York,1
+United States of America,"New York, NY",Carnegie Institution of Washington,1
+United States of America,"New York, NY",City University of New York,1
+United States of America,"New York, NY","Laboratories of the Division of Medicine and Public Health, Rockefeller Foundation",1
+United States of America,"New York, NY",SUNY Health Science Center,1
+United States of America,"New York, NY",Veterans Administration Hospital,1
+United States of America,"Philadelphia, PA",The Institute for Cancer Research,1
+United States of America,"Research Triangle Park, NC",National Institute of Environmental Health Sciences,1
+United States of America,"Richmond, VA",Virginia Commonwealth University,1
+United States of America,"Rochester, NY",University of Rochester,1
+United States of America,"San Diego, CA",The Salk Institute,1
+United States of America,"New Orleans, LA",Veterans Administration Hospital,1
+United States of America,"San Francisco, CA",Parker Institute for Cancer Immunotherapy,1
+United States of America,"St. Louis, MO",Saint Louis University,1
+United States of America,"Stanford, CA",Stanford Linear Accelerator Center,1
+United States of America,"Tempe, AZ",Arizona State University,1
+United States of America,Waltham MA,Brandeis University,1
+United States of America,"Washington, DC",Associated Universities Inc.,1
+United States of America,"Washington, DC",US Naval Research Laboratory,1
+United States of America,"Wilmington, DE",Du Pont,1
+United States of America,"Woods Hole, MA",Marine Biological Laboratory (MBL),1
+United States of America,"Worcester, MA",University of Massachusetts Medical School,1
+United States of America,"New York, NY",Bell Laboratories,1
+United States of America,"New Brunswick, NJ",Rutgers University,1
+United States of America,"Boulder, CO",National Institute of Standards and Technology,1
+United States of America,"Gaithersburg, MD",National Institute of Standards and Technology,1
+United States of America,"Buffalo, NY",The Medical Foundation of Buffalo,1
+United States of America,Chevy Chase,Howard Hughes Medical Institute,1
+United States of America,"Cleveland, OH",Western Reserve University,1
+United States of America,"Cold Spring Harbor, NY",Cold Spring Harbor Laboratory,1
+United States of America,"College Park, MD","University of Maryland, Department of Economics and School of Public Policy",1
+United States of America,Columbia,University of Missouri,1
+United States of America,"Dallas, TX",Texas Instruments,1
+United States of America,"Durham, NC",Howard Hughes Medical Institute,1
+United States of America,"Fairfax, VA",Center for Study of Public Choice,1
+United States of America,"Fairfax, VA",George Mason University,1
+United States of America,"Greenbelt, MD",NASA Goddard Space Flight Center,1
+United States of America,"Mountain View, CA","Semiconductor Laboratory of Beckman Instruments, Inc.",1
+United States of America,"Greenwich, CT",Long Term Capital Management,1
+United States of America,"Houston, TX",University of Texas,1
+United Kingdom,"Harwell, Berkshire",Atomic Energy Research Establishment,1
+United States of America,"La Jolla, CA",The Scripps Research Institute,1
+United States of America,"Madison, NJ",Drew University,1
+United States of America,Maine ME,University of Maine,1
+United States of America,"Medford, MA",Tufts University,1
+United States of America,"Memphis, TN",St. Jude Children's Research Hospital,1
+United States of America,"Minneapolis, MN",University of Minnesota,1
+United States of America,"Mountain View, CA","Digital Pathways, Inc.",1
+United Kingdom,Hertfordshire,Francis Crick Institute,1
+Switzerland,Berne,Berne University,1
+United Kingdom,Harlow,Standard Telecommunication Laboratories,1
+France,Paris,École Nationale Supérieur des Mines de Paris,1
+France,Paris,École Polytechnique,1
+France,Paris,École Supérieure de Physique et Chimie,1
+France,Paris,École municipale de physique et de chimie industrielles (Municipal School of Industrial Physics and Chemistry),1
+France,Rueil-Malmaison,Institut Français du Pétrole,1
+France,Strasbourg,Strasbourg University,1
+France,Strasbourg,Université Louis Pasteur,1
+France,Strasbourg,Université de Strasbourg,1
+France,Sèvres,Bureau International des Poids et Mesures (International Bureau of Weights and Measures),1
+France,Toulouse,Toulouse School of Economics (TSE),1
+France,Toulouse,Toulouse University,1
+Germany,Berlin,Institute for Infectious Diseases,1
+Germany,Berlin,Landwirtschaftliche Hochschule (Agricultural College),1
+Germany,Berlin,Max-Planck Institut,1
+Germany,Berlin,Max-Planck-Institut,1
+Germany,Berlin-Dahlem,Fritz-Haber-Institut,1
+Germany,Bonn,Rheinische Friedrich-Wilhelms-Universität,1
+Germany,Bonn,University of Bonn,1
+Germany,Cologne,Cologne University,1
+Germany,Frankfurt-on-the-Main,Frankfurt-on-the-Main University,1
+Germany,Frankfurt-on-the-Main,Max-Planck-Institut,1
+Germany,Garching,Max-Planck-Institut,1
+Germany,Greifswald,Greifswald University,1
+Germany,Halle,Halle University,1
+Germany,Heidelberg,German Cancer Research Center,1
+Germany,Heidelberg,Max-Planck Institut,1
+Germany,Heidelberg,Max-Planck-Institut,1
+Germany,J&uuml;lich,Forschungszentrum J&uuml;lich,1
+France,Paris,École Normale Supérieure,1
+France,Paris,World Foundation for AIDS Research and Prevention,1
+United Kingdom,Edinburgh,University of Edinburgh,1
+France,Paris,"Université de Paris, Laboratoire Immuno-Hématologie",1
+Australia,Canberra,Australian National University,1
+Australia,Melbourne,Walter and Eliza Hall Institute for Medical Research,1
+Australia,Nedlands,"NHMRC Helicobacter pylori Research Laboratory, QEII Medical Centre",1
+Australia,Weston Creek,Australian National University,1
+Austria,Altenberg; Grünau im Almtal,"Konrad-Lorenz-Institut der Österreichischen Akademie der Wissen­schaften, Forschungsstelle für Ethologie",1
+Austria,Innsbruck,Innsbruck University,1
+Belgium,Brussels,Brussels University,1
+Belgium,Ghent,Ghent University,1
+Belgium,Louvain,Université Catholique de Louvain,1
+Canada,Edmonton,University of Alberta,1
+Canada,"Hamilton, Ontario",McMaster University,1
+Canada,Kingston,Queen's University,1
+Canada,Ottawa,National Research Council of Canada,1
+Canada,Vancouver,University of British Columbia,1
+Canada,Waterloo,University of Waterloo,1
+China,Beijing,China Academy of Traditional Chinese Medicine,1
+Czech Republic,Prague,Polarographic Institute of the Czechoslovak Academy of Science,1
+Denmark,Aarhus,Aarhus University,1
+Denmark,Copenhagen,Finsen Medical Light Institute,1
+Denmark,Copenhagen,Niels Bohr Institute,1
+Denmark,Copenhagen,Nordita,1
+Denmark,Copenhagen,Polytechnic Institute,1
+Finland,Helsinki,University of Helsinki,1
+France,Grenoble,University of Grenoble,1
+France,Nancy,Nancy University,1
+France,Orsay,Université Paris-Saclay,1
+France,Palaiseau,École Polytechnique,1
+Germany,Mainz,Mainz University,1
+Germany,Mainz,Max-Planck-Institut,1
+Germany,Marburg,Marburg University,1
+Germany,Martinsried,Max-Planck-Institut,1
+Netherlands,Groningen,Groningen University,1
+Netherlands,Groningen,University of Groningen,1
+Netherlands,Rotterdam,The Netherlands School of Economics,1
+Portugal,Lisbon,University of Lisbon,1
+Russia,Moscow,Institute for Chemical Physics of the Academy of Sciences of the USSR,1
+Russia,St. Petersburg,A.F. Ioffe Physico-Technical Institute,1
+Russia,St. Petersburg,Military Medical Academy,1
+Spain,Madrid,Madrid University,1
+Sweden,Gothenburg,Göteborg University,1
+Sweden,Lidingö-Stockholm,Swedish Gas-Accumulator Co.,1
+Sweden,Stockholm,Royal Institute of Technology,1
+Sweden,Stockholm,Stockholm School of Economics,1
+Switzerland,Basel,Basel University,1
+Switzerland,Basel,Biozentrum der Universität,1
+Switzerland,Basel,Laboratorium der Farben-Fabriken J.R. Geigy A.G. (Laboratory of the J.R. Geigy Dye-Factory Co.),1
+Argentina,Buenos Aires,Instituto de Biologia y Medicina Experimental (Institute for Biology and Experimental Medicine),1
+Switzerland,Lausanne,University of Lausanne,1
+Tunisia,Tunis,Institut Pasteur,1
+United Kingdom,Beckenham,The Wellcome Research Laboratories,1
+United Kingdom,Birmingham,Birmingham University,1
+United Kingdom,Bodmin,Glynn Research Laboratories,1
+United Kingdom,Bristol,Bristol University,1
+United Kingdom,Bucksburn (Scotland),Rowett Research Institute,1
+United Kingdom,Cambridge,Gurdon Institute,1
+United Kingdom,Cambridge,Institute of Physical Chemistry,1
+United Kingdom,Cambridge,The Wellcome Trust Sanger Institute,1
+United Kingdom,Cardiff,Cardiff University,1
+Japan,Tsukuba,High Energy Accelerator Research Organization (KEK),1
+Japan,Tokyo,University of Tsukuba,1
+Japan,Tokyo,University of Tokyo,1
+Italy,Milan,Institute of Technology,1
+Germany,Munich,Max-Planck-Institut,1
+Germany,Munich,Technische Hochschule (Institute of Technology),1
+Germany,Munster,Munster University,1
+Germany,Mülheim/Ruhr,Max-Planck-Institut,1
+Germany,Stuttgart,Max-Planck-Institut,1
+Germany,Tübingen,Max-Planck-Institut,1
+Germany,Würzburg,Würzburg University,1
+Hungary,Szeged,Szeged University,1
+India,Calcutta,Calcutta University,1
+Ireland,Dublin,Trinity College,1
+Israel,Jerusalem,"University of Jerusalem, Center for Rationality",1
+Israel,Rehovot,Weizmann Institute of Science,1
+Italy,Pavia,Pavia University,1
+Japan,Tokyo,Tokyo University of Education,1
+Italy,Rome,Institute of Cell Biology of the C.N.R.,1
+Italy,Rome,Istituto Superiore di Sanità (Chief Institute of Public Health),1
+Italy,Rome,Rome University,1
+Italy,Trieste,International Centre for Theoretical Physics,1
+Japan,Kashiwa,University of Tokyo,1
+Japan,Kyoto,Kyoto Sangyo University,1
+Japan,Kyoto,Shimadzu Corp.,1
+Japan,Nagoya,Meijo University,1
+Japan,Sapporo,Hokkaido University,1
+Japan,Tokyo,Asahi Kasei Corporation,1
+Japan,Tokyo,Kitasato University,1
+Japan,Tokyo,Tokyo Institute of Technology,1
+United States of America,"Yorktown Heights, NY",IBM Thomas J. Watson Research Center,1
