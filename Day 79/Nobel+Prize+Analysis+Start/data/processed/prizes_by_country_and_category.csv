@@ -1,0 +1,212 @@
+birth_country_current,category,prize,country_total
+United States of America,Medicine,78,281
+United States of America,Physics,70,281
+United States of America,Chemistry,55,281
+United States of America,Economics,49,281
+United States of America,Peace,19,281
+United States of America,Literature,10,281
+United Kingdom,Medicine,28,105
+United Kingdom,Chemistry,27,105
+United Kingdom,Physics,24,105
+United Kingdom,Peace,11,105
+United Kingdom,Economics,8,105
+United Kingdom,Literature,7,105
+Germany,Chemistry,26,84
+Germany,Physics,26,84
+Germany,Medicine,18,84
+Germany,Literature,8,84
+Germany,Peace,5,84
+Germany,Economics,1,84
+France,Medicine,12,57
+France,Literature,11,57
+France,Chemistry,10,57
+France,Peace,10,57
+France,Physics,10,57
+France,Economics,4,57
+Sweden,Literature,7,29
+Sweden,Medicine,7,29
+Sweden,Peace,5,29
+Sweden,Chemistry,4,29
+Sweden,Physics,4,29
+Sweden,Economics,2,29
+Japan,Physics,11,27
+Poland,Physics,8,27
+Japan,Chemistry,7,27
+Poland,Literature,6,27
+Poland,Medicine,6,27
+Japan,Medicine,5,27
+Poland,Chemistry,4,27
+Japan,Literature,3,27
+Poland,Peace,2,27
+Japan,Peace,1,27
+Poland,Economics,1,27
+Russia,Physics,10,26
+Russia,Literature,5,26
+Russia,Chemistry,4,26
+Russia,Economics,3,26
+Russia,Medicine,2,26
+Russia,Peace,2,26
+Canada,Physics,6,20
+Canada,Chemistry,4,20
+Canada,Medicine,4,20
+Canada,Economics,3,20
+Canada,Literature,2,20
+Canada,Peace,1,20
+Italy,Literature,6,19
+Switzerland,Medicine,6,19
+Switzerland,Physics,6,19
+Italy,Medicine,5,19
+Italy,Physics,5,19
+Switzerland,Chemistry,3,19
+Switzerland,Peace,3,19
+Italy,Chemistry,1,19
+Italy,Economics,1,19
+Italy,Peace,1,19
+Switzerland,Literature,1,19
+Netherlands,Physics,9,18
+Austria,Medicine,6,18
+Austria,Chemistry,5,18
+Netherlands,Chemistry,4,18
+Austria,Physics,3,18
+Austria,Literature,2,18
+Netherlands,Economics,2,18
+Netherlands,Medicine,2,18
+Austria,Economics,1,18
+Austria,Peace,1,18
+Netherlands,Peace,1,18
+China,Physics,5,12
+Denmark,Literature,4,12
+Denmark,Medicine,4,12
+Norway,Economics,3,12
+China,Literature,2,12
+China,Medicine,2,12
+China,Peace,2,12
+Denmark,Physics,2,12
+Norway,Chemistry,2,12
+Norway,Literature,2,12
+Norway,Medicine,2,12
+Norway,Peace,2,12
+China,Chemistry,1,12
+Denmark,Chemistry,1,12
+Denmark,Peace,1,12
+Norway,Physics,1,12
+Australia,Medicine,7,10
+Australia,Physics,2,10
+Australia,Chemistry,1,10
+Belgium,Medicine,3,9
+Belgium,Peace,3,9
+Hungary,Chemistry,3,9
+South Africa,Medicine,3,9
+South Africa,Peace,3,9
+Hungary,Medicine,2,9
+Hungary,Physics,2,9
+India,Economics,2,9
+India,Literature,2,9
+India,Medicine,2,9
+South Africa,Literature,2,9
+Belgium,Chemistry,1,9
+Belgium,Literature,1,9
+Belgium,Physics,1,9
+Hungary,Economics,1,9
+Hungary,Literature,1,9
+India,Chemistry,1,9
+India,Peace,1,9
+India,Physics,1,9
+South Africa,Chemistry,1,9
+Spain,Literature,5,7
+Spain,Medicine,2,7
+Israel,Chemistry,4,6
+Egypt,Peace,3,6
+Czech Republic,Medicine,2,6
+Egypt,Chemistry,2,6
+Czech Republic,Chemistry,1,6
+Czech Republic,Literature,1,6
+Czech Republic,Peace,1,6
+Czech Republic,Physics,1,6
+Egypt,Literature,1,6
+Israel,Economics,1,6
+Israel,Peace,1,6
+Ireland,Literature,3,5
+Ukraine,Literature,2,5
+Ukraine,Medicine,2,5
+Finland,Chemistry,1,5
+Finland,Economics,1,5
+Finland,Literature,1,5
+Finland,Medicine,1,5
+Finland,Peace,1,5
+Ireland,Medicine,1,5
+Ireland,Physics,1,5
+Ukraine,Chemistry,1,5
+Argentina,Medicine,2,4
+Argentina,Peace,2,4
+Belarus,Peace,2,4
+Belarus,Economics,1,4
+Belarus,Physics,1,4
+Romania,Chemistry,1,4
+Romania,Literature,1,4
+Romania,Medicine,1,4
+Romania,Peace,1,4
+New Zealand,Chemistry,2,3
+Pakistan,Physics,2,3
+Turkey,Literature,2,3
+Lithuania,Chemistry,1,3
+Lithuania,Literature,1,3
+Lithuania,Medicine,1,3
+Mexico,Chemistry,1,3
+Mexico,Literature,1,3
+Mexico,Peace,1,3
+New Zealand,Medicine,1,3
+Pakistan,Peace,1,3
+Turkey,Chemistry,1,3
+Chile,Literature,2,2
+East Timor,Peace,2,2
+Liberia,Peace,2,2
+Algeria,Literature,1,2
+Algeria,Physics,1,2
+Bosnia and Herzegovina,Chemistry,1,2
+Bosnia and Herzegovina,Literature,1,2
+Colombia,Literature,1,2
+Colombia,Peace,1,2
+Guatemala,Literature,1,2
+Guatemala,Peace,1,2
+Iran,Literature,1,2
+Iran,Peace,1,2
+Korea (South Korea),Chemistry,1,2
+Korea (South Korea),Peace,1,2
+Luxembourg,Medicine,1,2
+Luxembourg,Physics,1,2
+Portugal,Literature,1,2
+Portugal,Medicine,1,2
+Saint Lucia,Economics,1,2
+Saint Lucia,Literature,1,2
+Azerbaijan,Physics,1,1
+Bangladesh,Peace,1,1
+Brazil,Medicine,1,1
+Bulgaria,Literature,1,1
+Costa Rica,Peace,1,1
+Croatia,Chemistry,1,1
+Cyprus,Economics,1,1
+Democratic Republic of the Congo,Peace,1,1
+Ethiopia,Peace,1,1
+Ghana,Peace,1,1
+Greece,Literature,1,1
+Guadeloupe Island,Literature,1,1
+Iceland,Literature,1,1
+Indonesia,Medicine,1,1
+Iraq,Peace,1,1
+Kenya,Peace,1,1
+Latvia,Chemistry,1,1
+Madagascar,Literature,1,1
+Morocco,Physics,1,1
+Myanmar,Peace,1,1
+Nigeria,Literature,1,1
+Peru,Literature,1,1
+Republic of Macedonia,Peace,1,1
+Slovakia,Physics,1,1
+Slovenia,Chemistry,1,1
+Taiwan,Chemistry,1,1
+Trinidad,Literature,1,1
+Venezuela,Medicine,1,1
+Vietnam,Peace,1,1
+Yemen,Peace,1,1
+Zimbabwe,Peace,1,1

@@ -1,0 +1,38 @@
+{
+  "rows": 962,
+  "columns": 18,
+  "first_year": 1901,
+  "last_year": 2020,
+  "duplicate_rows": 0,
+  "pct_female": 6.21,
+  "repeat_winners": [
+    "Comité international de la Croix Rouge (International Committee of the Red Cross)",
+    "Frederick Sanger",
+    "John Bardeen",
+    "Linus Carl Pauling",
+    "Marie Curie, née Sklodowska",
+    "Office of the United Nations High Commissioner for Refugees (UNHCR)"
+  ],
+  "category_count": 6,
+  "most_prizes_category": "Medicine",
+  "fewest_prizes_category": "Economics",
+  "first_economics_year": 1969,
+  "first_economics_winners": [
+    "Jan Tinbergen",
+    "Ragnar Frisch"
+  ],
+  "oldest_winner": {
+    "name": "John Goodenough",
+    "age": 97,
+    "category": "Chemistry",
+    "year": 2019
+  },
+  "youngest_winner": {
+    "name": "Malala Yousafzai",
+    "age": 17,
+    "category": "Peace",
+    "year": 2014
+  },
+  "mean_winning_age": 59.9,
+  "winning_age_75th_percentile": 69.0
+}
