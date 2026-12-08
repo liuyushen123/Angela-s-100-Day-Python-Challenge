@@ -1,0 +1,43 @@
+{
+  "yearly_rows": 12,
+  "monthly_rows": 98,
+  "years": [
+    1841,
+    1842,
+    1843,
+    1844,
+    1845,
+    1846
+  ],
+  "monthly_first": "1841-01",
+  "monthly_last": "1849-03",
+  "nan_values": 0,
+  "duplicate_rows": 0,
+  "avg_monthly_births": 267.0,
+  "avg_monthly_deaths": 22.5,
+  "overall_pct_deaths": 7.08,
+  "clinic_births": {
+    "clinic 1": 20042,
+    "clinic 2": 17791
+  },
+  "clinic_max_yearly_deaths": {
+    "clinic 1": 518,
+    "clinic 2": 202
+  },
+  "clinic_pct_deaths": {
+    "clinic 1": 9.92,
+    "clinic 2": 3.88
+  },
+  "handwashing_start": "1847-06-01",
+  "months_before": 76,
+  "months_after": 22,
+  "avg_monthly_pct_deaths_before": 10.5,
+  "avg_monthly_pct_deaths_after": 2.11,
+  "reduction_percentage_points": 8.4,
+  "times_lower": 5.0,
+  "total_pct_deaths_before": 10.53,
+  "total_pct_deaths_after": 2.15,
+  "t_statistic": 5.512,
+  "p_value": 2.985436556724523e-07,
+  "significant_at_99pct": true
+}
