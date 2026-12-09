@@ -1,0 +1,42 @@
+{
+  "rows": 506,
+  "features": 13,
+  "nan_values": 0,
+  "duplicate_rows": 0,
+  "avg_ptratio": 18.46,
+  "avg_price_dollars": 22532.81,
+  "min_rooms": 3.56,
+  "max_rooms": 8.78,
+  "areas_next_to_river": 35,
+  "price_skew": 1.108,
+  "log_price_skew": -0.33,
+  "areas_at_price_cap": 16,
+  "price_cap_dollars": 50000,
+  "areas_rad_24": 132,
+  "areas_rad_24_and_indus_18_1": 132,
+  "strongest_positive_feature": "RM",
+  "strongest_negative_feature": "LSTAT",
+  "extra_room_premium_dollars": 3108.46,
+  "original_model": {
+    "train_r2": 0.75,
+    "test_r2": 0.671,
+    "residual_mean": -0.0,
+    "residual_skew": 1.46
+  },
+  "log_model": {
+    "train_r2": 0.793,
+    "test_r2": 0.745,
+    "residual_mean": 0.0,
+    "residual_skew": 0.09
+  },
+  "average_property": {
+    "original_model_dollars": 22383.77,
+    "log_model_log_price": 3.03,
+    "log_model_dollars": 20703.18
+  },
+  "custom_property": {
+    "original_model_dollars": 28689.26,
+    "log_model_log_price": 3.25,
+    "log_model_dollars": 25792.03
+  }
+}
